@@ -1,0 +1,12 @@
+{
+  "name": "fiddle",
+  "interface": { "displayName": "Fiddle" },
+  "plugins": [
+    {
+      "name": "fiddle",
+      "source": { "source": "local", "path": "./plugins/fiddle" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Design"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "fiddle",
+  "owner": {
+    "name": "Fiddle",
+    "url": "https://fiddle.is"
+  },
+  "plugins": [
+    {
+      "name": "fiddle",
+      "source": "./plugins/fiddle",
+      "description": "Bring designers' work from Fiddle into your codebase: read frames, comments and code changes, apply them locally, and ask Fiddle's design agent for changes."
+    }
+  ],
+  "description": "Fiddle's plugin for coding agents: designers' work from Fiddle, in your codebase."
+}

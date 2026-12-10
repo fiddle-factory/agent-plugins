@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fiddle",
+  "version": "0.1.0",
+  "description": "Bring designers' work from Fiddle into your codebase: read frames, comments and code changes, apply them locally, and ask Fiddle's design agent for changes.",
+  "author": {
+    "name": "Fiddle",
+    "url": "https://fiddle.is"
+  },
+  "homepage": "https://fiddle.is",
+  "repository": "https://github.com/fiddle-factory/agent-plugins",
+  "license": "Apache-2.0",
+  "keywords": ["design", "ui", "components", "storybook", "design-handoff"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Fiddle",
+        "shortDescription": "Designers' changes, in code",
+        "longDescription": "Fiddle is where designers work on your codebase's UI: each project is a canvas of frames that render your components' stories. With this plugin your agent reads Fiddle projects, frames and comments, applies the code changes Fiddle made for a frame to your checkout, replies to and resolves feedback, opens pull requests, asks Fiddle's design agent for new designs, and uploads a codebase to Fiddle.",
+        "developerName": "Fiddle",
+        "category": "Design",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://fiddle.is",
+        "defaultPrompt": [
+          "Bring the latest Fiddle design changes into this repo",
+          "Address the open Fiddle comments on our components",
+          "Upload this repository to Fiddle"
+        ],
+        "privacyPolicyURL": "https://fiddle.is/privacy",
+        "termsOfServiceURL": "https://fiddle.is/terms"
+      }
+    }
+  }
+}

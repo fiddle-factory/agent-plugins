@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fiddle": {
+      "type": "http",
+      "url": "https://api.fiddle.is/mcp"
+    }
+  }
+}

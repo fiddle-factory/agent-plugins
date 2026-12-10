@@ -1,0 +1,17 @@
+{
+  "name": "fiddle",
+  "displayName": "Fiddle",
+  "version": "0.1.0",
+  "description": "Bring designers' work from Fiddle into your codebase: read frames, comments and code changes, apply them locally, and ask Fiddle's design agent for changes.",
+  "author": {
+    "name": "Fiddle",
+    "url": "https://fiddle.is"
+  },
+  "homepage": "https://fiddle.is",
+  "repository": "https://github.com/fiddle-factory/agent-plugins",
+  "license": "Apache-2.0",
+  "keywords": ["design", "ui", "components", "storybook", "design-handoff"],
+  "privacyPolicyUrl": "https://fiddle.is/privacy",
+  "termsOfServiceUrl": "https://fiddle.is/terms",
+  "documentationUrl": "https://github.com/fiddle-factory/agent-plugins#readme"
+}
