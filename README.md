@@ -65,11 +65,15 @@ The plugin's skills tell the agent how to combine these:
 `fiddle-upload-codebase` runs `npx @fiddle-factory/mcp upload` in your repository. It zips the
 folder and uploads it to Fiddle, which builds a workspace from it for your organization.
 
-The zip leaves out `.git`, `.env` files (except `.env.example`, `.env.sample` and `.env.template`),
-`*.pem` and `*.key` files, dependencies such as `node_modules`, and caches and build folders such
-as `.next`, `.turbo` and `coverage`. Everything else in the folder is uploaded. Fiddle then leaves
-what your `.gitignore` excludes out of the workspace. Move anything you don't want to share out of
-the folder before you upload.
+The zip holds the files git would commit: the ones you track, and untracked ones that git doesn't
+ignore. What your `.gitignore`, `.git/info/exclude` or global git excludes leave out stays on your
+machine. The zip also leaves out `.git`, `.env` files (except `.env.example`, `.env.sample` and
+`.env.template`) even where `.gitignore` allows them, `*.pem` and `*.key` files, dependencies such
+as `node_modules`, and caches and build folders such as `.next`, `.turbo` and `coverage`.
+
+Untracked files that git doesn't ignore are uploaded, so check `git status` before you upload, and
+add anything you don't want to share to `.gitignore` or move it out of the folder. In a folder that
+isn't a git checkout, everything except that list is uploaded.
 
 ## Privacy and terms
 
