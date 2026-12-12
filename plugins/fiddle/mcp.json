@@ -3,7 +3,20 @@
   "mcpServers": {
     "fiddle": {
       "type": "streamable-http",
-      "url": "https://api.fiddle.is/mcp"
+      "url": "https://api.fiddle.is/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://wnahgkuihtiblhabadmt.supabase.co/auth/v1/oauth/authorize",
+            "tokenUrl": "https://wnahgkuihtiblhabadmt.supabase.co/auth/v1/oauth/token",
+            "registrationUrl": "https://wnahgkuihtiblhabadmt.supabase.co/auth/v1/oauth/clients/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
     }
   }
 }
