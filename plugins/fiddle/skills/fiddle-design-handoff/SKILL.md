@@ -25,7 +25,7 @@ The Fiddle MCP server's tools do the work. If they are missing or answer that yo
 
 ## Act on comments
 
-1. `list_comments` (open by default; pass `frameId` for one frame). Each thread has the frame it's on and the comments.
+1. `list_comments` (open threads by default; with `frameId`, only that frame's). Each thread has the frame it's on and the comments.
 2. Make the change in code. Where the feedback is unclear, ask the user rather than guess.
 3. After the user has the change, `reply_to_comment` saying what you changed, then `resolve_comment`. Both post as the user: confirm with the user before posting.
 4. To raise something yourself, `create_comment` starts a thread on a frame. Both comment tools take `mention`, people from the project's organization by email or name, who are notified.
