@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "fiddle",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Bring designers' work from Fiddle into your codebase: read frames, comments and code changes, apply them locally, and ask Fiddle's design agent for changes.",
   "author": {
     "name": "Fiddle",
@@ -16,7 +16,7 @@
       "interface": {
         "displayName": "Fiddle",
         "shortDescription": "Designers' changes, in code",
-        "longDescription": "Fiddle is where designers work on your codebase's UI: each project is a canvas of frames that render your components' stories. With this plugin your agent reads Fiddle projects, frames and comments, applies the code changes Fiddle made for a frame to your checkout, replies to and resolves feedback, opens pull requests, asks Fiddle's design agent for new designs, and uploads a codebase to Fiddle.",
+        "longDescription": "Fiddle is where designers work on your codebase's UI: each project is a canvas of frames that render your components' stories. With this plugin your agent reads Fiddle projects, frames and comments, applies the code changes Fiddle made for a frame to your checkout, replies to and resolves feedback, opens pull requests and asks Fiddle's design agent for new designs.",
         "developerName": "Fiddle",
         "category": "Developer Tools",
         "capabilities": [
@@ -24,15 +24,14 @@
           "Apply the code changes Fiddle made for a frame to your checkout",
           "Comment on frames, and reply to and resolve feedback",
           "Share a frame's picture by public link for pull requests",
-          "Ask Fiddle's design agent for new designs and changes",
-          "Upload a codebase to Fiddle"
+          "Ask Fiddle's design agent for new designs and changes"
         ],
         "websiteURL": "https://fiddle.is",
         "supportURL": "https://fiddle.is/contact",
         "defaultPrompt": [
           "Bring the latest Fiddle design changes into this repo",
           "Address the open Fiddle comments on our components",
-          "Upload this repository to Fiddle"
+          "Ask Fiddle to design a new variant of our Button"
         ],
         "privacyPolicyURL": "https://fiddle.is/privacy",
         "termsOfServiceURL": "https://fiddle.is/terms",
